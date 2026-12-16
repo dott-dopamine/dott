@@ -167,7 +167,7 @@ body.calendar-page .topbar .calendar-nav-short{display:none}
   body.calendar-page .topbar .calendar-nav-full{display:none}
   body.calendar-page .topbar .calendar-nav-short{display:inline}
   body.calendar-page .topbar .nav{
-    grid-template-columns:minmax(0,4.5fr) minmax(0,4.2fr) minmax(0,4.2fr) minmax(0,6.2fr) minmax(0,4.2fr)!important;
+    grid-template-columns:minmax(0,4.5fr) minmax(0,4.2fr) minmax(0,4.2fr) minmax(0,6.2fr) minmax(0,4.2fr) minmax(0,4.2fr)!important;
   }
   body.calendar-page .topbar .nav a{
     font-size:clamp(11px,3.2vw,13px)!important;
@@ -235,4 +235,8 @@ body.calendar-page .topbar .calendar-nav-short{display:none}
     text-align:center;
   }
 }
-</style></head><body class="calendar-page"><div class="shell" id="app"></div><script src="bootstrap.js?v=20261205-baekseok-theme-v2" data-entry="calendar.js?entry=20261206-detail-no-shift-v13"></script></body></html>
+
+@media(max-width:359px){
+  body.calendar-page .topbar .nav{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+</style></head><body class="calendar-page"><div class="shell" id="app"></div><script src="bootstrap.js?v=20261216-jjack-nav-v1" data-entry="calendar.js?entry=20261206-detail-no-shift-v13"></script></body></html>
